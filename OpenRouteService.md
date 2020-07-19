@@ -1,0 +1,1 @@
+Pour utiliser les services de cette API, il est nécessaire de se créer un compte pour obtenir une clef. Celle-ci vous permettra de pouvoir lancer des requêtes pour générer un itinéraire et obtenir des informations sur celui-ci.
