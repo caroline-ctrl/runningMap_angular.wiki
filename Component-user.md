@@ -25,3 +25,5 @@ npm generate component user/user-detail
 `
 
 ## Le service
+Le service permet d'envoyer des requêtes sur l'api nodejs créé précédemment. Bien penser a importer le modèle.    
+Le nom des routes se réfère aux noms se trouvant sur l'api nodejs.
